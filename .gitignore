@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.DS_Store
+npm-debug.log*
+coverage/
+outputs/
+.idea/
+.vscode/
+
+# Capacitor / Android machine-specific and generated files
+frontend/android/.gradle/
+frontend/android/.kotlin/
+frontend/android/build/
+frontend/android/app/build/
+frontend/android/local.properties
+*.jks
+*.keystore

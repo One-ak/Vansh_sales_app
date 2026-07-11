@@ -1,0 +1,28 @@
+{
+  "name": "sales-tracking-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack internal sales tracking system with live location, visits, orders, payments, and TA/DA workflows.",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\"",
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "build": "npm run build --workspace frontend",
+    "android:init": "npm run android:init --workspace frontend",
+    "android:sync": "npm run android:sync --workspace frontend",
+    "android:open": "npm run android:open --workspace frontend",
+    "android:build": "npm run android:build --workspace frontend",
+    "start": "npm run start --workspace backend",
+    "seed": "npm run seed --workspace backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
